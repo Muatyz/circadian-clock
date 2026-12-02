@@ -1,0 +1,12 @@
+extends: ./uncoupled_100cell_timescale.yaml
+name: coupled_100cell_nuclear_import
+description: Large-population (40M + 60E = 100) Dual PDF coupled network via nuclear_import target (Gonze Fig. 1C style)
+activity:
+  beta_A_M: 0.10
+  beta_A_E: 0.10
+pdf:
+  pdf_clock_target: nuclear_import
+  kappa_PKA_M: 1.5
+  kappa_PKA_E: 1.5
+  gamma_elec_M: 4.0
+  gamma_elec_E: 4.0

@@ -1,0 +1,10 @@
+- [ ] 预计图像安排
+    - 无耦合神经元
+        1. 随机生成 10 个神经振子, 观察其分子钟振荡行为 (有光, 切换为无光, 借鉴 Diambra Figure 2)
+        2. 计算固有周期直方图, 观察其周期分布 (借鉴 Gonze Figure 1A/C)
+    - 耦合神经元
+        1. 随机生成 10 个耦合神经振子, 观察其分子钟振荡行为 (有光, 切换为无光, 借鉴 Diambra Figure 6)
+        2. 计算固有周期直方图, 观察其周期分布 (借鉴 Gonze Figure 7A/C)
+    - 计算给定系统下的 phase response curve 并观察其 Fourier 系数
+    - mutant 行为预测
+    - pdf: ca2+ 吸收, 内质网

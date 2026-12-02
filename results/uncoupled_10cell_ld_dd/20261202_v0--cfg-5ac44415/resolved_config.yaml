@@ -1,0 +1,110 @@
+name: uncoupled_10cell_ld_dd
+description: 10 uncoupled heterogeneous oscillators (4M + 6E), 6d LD -> 10d DD (Diambra
+  Fig. 2 & Gonze Fig. 1A baseline)
+network:
+  n_M: 4
+  n_E: 6
+  seed: 42
+  init_jitter: 0.15
+clock:
+  v_sp: 1.0
+  v_st: 1.0
+  v_mp: 0.7
+  v_mt: 0.7
+  K_mp: 0.2
+  K_mt: 0.2
+  K_Ip: 1.0
+  K_It: 1.0
+  n: 4.0
+  k_sp: 0.9
+  k_st: 0.9
+  V_1p: 8.0
+  V_2p: 1.0
+  V_3p: 8.0
+  V_4p: 1.0
+  V_1t: 8.0
+  V_2t: 1.0
+  V_3t: 8.0
+  V_4t: 1.0
+  K_1p: 2.0
+  K_2p: 2.0
+  K_3p: 2.0
+  K_4p: 2.0
+  K_1t: 2.0
+  K_2t: 2.0
+  K_3t: 2.0
+  K_4t: 2.0
+  v_dp: 2.0
+  v_dt: 2.0
+  K_dp: 0.2
+  K_dt: 0.2
+  k_3: 1.2
+  k_4: 0.6
+  k_in: 0.6
+  k_out: 0.2
+  k_d: 0.01
+  k_dc: 0.01
+  k_dn: 0.01
+  chi_L: 1.0
+activity:
+  K_g: 1.2
+  m: 4.0
+  g0_Na: 0.2
+  dg_Na: 0.1
+  g0_K: 1.0
+  dg_K: 0.54
+  E_Na: 50.0
+  E_K: -80.0
+  V_th: -57.5
+  dV: 2.0
+  tau_a: 0.15
+  tau_u: 0.5
+  beta_A_M: 0.0
+  beta_A_E: 0.0
+  K_u: 0.5
+  g_kir_M: 0.0
+  g_kir_E: 0.0
+pdf:
+  k_rel_M: 0.0
+  beta_pdf: 0.5
+  K_q: 1.5
+  E_MM: 1.0
+  E_EM: 1.0
+  kappa_PKA_M: 0.0
+  kappa_PKA_E: 0.0
+  gamma_elec_M: 0.0
+  gamma_elec_E: 0.0
+  pdf_clock_target: tim_deg
+synaptic:
+  W_MM: 0.0
+  W_EE: 0.0
+  W_ME: 0.0
+  W_EM: 0.0
+heterogeneity:
+  mode: kinetic
+  params:
+  - v_dp
+  - v_dt
+  cv: 0.06
+  coupled_draw: true
+  clip_sigma: 2.5
+  M_scale: 1.0
+  E_scale: 1.0
+light:
+  mode: LD_to_DD
+  ld_days: 6.0
+  dd_days: 10.0
+  period_hours: 24.0
+  light_hours: 12.0
+  warmup_days: 0.0
+solver:
+  method: RK45
+  rtol: 1.0e-06
+  atol: 1.0e-08
+  dt_out: 0.1
+  max_step: 0.25
+analysis:
+  ld_analysis_days: 4.0
+  dd_analysis_days: 6.0
+  min_peak_distance_hours: 12.0
+  min_peak_prominence: 0.05

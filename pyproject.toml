@@ -1,0 +1,32 @@
+[project]
+name = "circadian-clock"
+version = "0.1.0"
+description = "Multiscale electro-molecular circadian clock network simulator for Drosophila Morning/Evening neurons"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pyyaml>=6.0",
+    "scipy>=1.14",
+    "tqdm>=4.70.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+]
+
+[project.scripts]
+circadian-clock = "circadian_clock.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/circadian_clock"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

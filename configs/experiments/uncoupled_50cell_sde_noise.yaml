@@ -1,0 +1,25 @@
+extends: ../base/me_10cell_ld_dd.yaml
+name: uncoupled_50cell_sde_noise
+description: 50 identical uncoupled neurons (20M + 30E) driven by multiplicative molecular noise (Diambra 2012 Fig. 2 style)
+network:
+  n_M: 20
+  n_E: 30
+  seed: 42
+  init_jitter: 0.15
+heterogeneity:
+  mode: none
+  cv: 0.0
+noise:
+  mode: multiplicative
+  sigma_mult: 0.03
+  dt_sde: 0.01
+  method: milstein
+  targets: clock
+activity:
+  beta_A_M: 0.0
+  beta_A_E: 0.0
+pdf:
+  kappa_PKA_M: 0.0
+  kappa_PKA_E: 0.0
+  gamma_elec_M: 0.0
+  gamma_elec_E: 0.0

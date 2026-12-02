@@ -1,0 +1,12 @@
+extends: ../base/me_10cell_ld_dd.yaml
+name: uncoupled_10cell_ld_dd
+description: 10 uncoupled heterogeneous oscillators (4M + 6E), 6d LD -> 10d DD (Diambra Fig. 2 & Gonze Fig. 1A baseline)
+pdf:
+  k_rel_M: 0.0
+  kappa_PKA_M: 0.0
+  kappa_PKA_E: 0.0
+  gamma_elec_M: 0.0
+  gamma_elec_E: 0.0
+activity:
+  beta_A_M: 0.0
+  beta_A_E: 0.0

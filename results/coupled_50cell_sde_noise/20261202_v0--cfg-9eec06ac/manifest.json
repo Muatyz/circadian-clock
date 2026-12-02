@@ -1,0 +1,16 @@
+{
+  "package_version": "0.1.0",
+  "created_at": "2026-12-02T06:45:48",
+  "python_version": "3.12.13",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "experiment": "coupled_50cell_sde_noise",
+  "fingerprint": "9eec06ac",
+  "state_dim": 620,
+  "solver_success": true,
+  "solver_message": "ok (sde=milstein, dt=0.01h, clamps=0)",
+  "elapsed_seconds": 3.9913,
+  "total_nfev": 40088,
+  "min_state_value": 0.0008235714369266452,
+  "clamp_count": 0,
+  "heterogeneity_recorded": {}
+}

@@ -1,0 +1,15 @@
+extends: ../base/me_10cell_ld_dd.yaml
+name: coupled_10cell_tim_deg
+description: 10 coupled oscillators (4M + 6E) with v0 Dual PDF TIM-stabilization target (tim_deg) + acute excitation + Activity->Clock
+activity:
+  beta_A_M: 0.15
+  beta_A_E: 0.15
+pdf:
+  k_rel_M: 1.0
+  beta_pdf: 0.5
+  K_q: 1.5
+  kappa_PKA_M: 0.8
+  kappa_PKA_E: 0.8
+  gamma_elec_M: 4.0
+  gamma_elec_E: 4.0
+  pdf_clock_target: tim_deg
